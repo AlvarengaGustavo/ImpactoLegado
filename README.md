@@ -2,6 +2,8 @@
 
 Prova de conceito para apoiar a análise de impacto de mudanças em código Python legado. Dado um módulo a alterar, a ferramenta identifica consumidores por importação, testes estruturalmente relacionados e comentários que podem indicar dívida técnica. O sistema de exemplo é fictício; a análise estática não executa o código examinado.
 
+[Abrir a demonstração no Streamlit](https://impactolegado.streamlit.app/)
+
 ## Funcionamento
 
 - O núcleo lê importações e comentários com `ast` e `tokenize`, constrói um grafo dirigido e percorre seus consumidores diretos e indiretos. Uma importação indica possível impacto estrutural, não cobertura de comportamento.

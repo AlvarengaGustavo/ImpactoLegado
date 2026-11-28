@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 import streamlit as st
-from impactolegacy import ROOT, CHANGE_TYPES, analyse, modules_in, train_model
+from impactolegacy import ROOT, CHANGE_TYPES, analyse, is_test, modules_in, train_model
 from evaluate_model import evaluate
 
 st.set_page_config(page_title='ImpactoLegado', page_icon='◈', layout='wide')
@@ -26,7 +26,7 @@ analysis_tab, model_tab = st.tabs(['Análise de mudança', 'Avaliação da IA'])
 with analysis_tab:
     st.subheader('Configuração')
     st.caption('Projeto: sistema fictício de fechamento de pedidos e faturamento. Nenhum código é executado na análise.')
-    modules = [name for name in modules_in(root) if not name.startswith('tests.')]
+    modules = [name for name in modules_in(root) if not is_test(name)]
     target = st.selectbox('Módulo-alvo', modules, index=modules.index('legacy_checkout.pricing'))
     change_type = st.selectbox('Tipo de mudança', list(CHANGE_TYPES), format_func=lambda x: x.replace('_',' ').capitalize())
     change = st.text_input('Mudança pretendida (descrição para o relatório)', 'Alterar o cálculo de desconto')
@@ -49,7 +49,7 @@ with analysis_tab:
         st.subheader('Resumo da análise')
         direct = sum(x['relation']=='direto' for x in result['affected_modules'])
         indirect = sum(x['relation']=='indireto' for x in result['affected_modules'])
-        metrics = [len(result['affected_modules'])-1,direct,indirect,len(result['related_tests']),len(result['possible_debt']),sum(p['level']=='alta' for p in result['priorities'])]
+        metrics = [direct+indirect,direct,indirect,len(result['related_tests']),len(result['possible_debt']),sum(p['level']=='alta' for p in result['priorities'])]
         labels = ['Consumidores','Diretos','Indiretos','Testes relacionados','Candidatos a dívida','Prioridade alta']
         for col,label,value in zip(st.columns(6),labels,metrics):
             col.metric(label,value)
@@ -58,7 +58,7 @@ with analysis_tab:
         st.caption('Uma seta A → B significa que A importa B. Apenas arestas encontradas no código são exibidas.')
         nodes = result['affected_modules']+result['related_tests']
         def q(text):
-            return json.dumps(text)
+            return json.dumps(text, ensure_ascii=False)
         dot = ['digraph Impacto { rankdir=LR; graph [bgcolor="transparent"]; node [shape=box, style="rounded,filled", fontname="Arial", color="#bcc7cf", fillcolor="#eef2f4"]; edge [color="#728191"];']
         for node in nodes:
             name=node['module']
@@ -107,8 +107,13 @@ with model_tab:
     report=evaluation((ROOT/'training_comments.json').stat().st_mtime,(ROOT/'evaluation_comments.json').stat().st_mtime)
     d=report['datasets']
     st.caption(f'Dados sintéticos: {d["training"]} comentários de treinamento e {d["evaluation"]} de avaliação. Amostra exploratória, sem validação em repositórios reais.')
-    st.dataframe([{'Método':name,**{key:values[key] for key in ('accuracy','precision','recall','f1')}} for name,values in [('IA',report['model']),('Palavras-chave',report['baseline'])]],hide_index=True,width="stretch")
-    st.write('Matriz de confusão (linhas: esperado 0/1; colunas: previsto 0/1):',report['model']['confusion_matrix'])
+    methods = [('IA', report['model']), ('Palavras-chave', report['baseline'])]
+    st.dataframe([{'Método': name, **{key: values[key] for key in ('accuracy', 'precision', 'recall', 'f1')}}
+                  for name, values in methods], hide_index=True, width='stretch')
+    st.subheader('Matrizes de confusão')
+    st.caption('As linhas indicam a classe esperada (0 e 1). As colunas indicam a classe prevista (0 e 1).')
+    for name, values in methods:
+        st.markdown(f"**{name}** · `{values['confusion_matrix']}`")
     st.write('Erros do classificador:')
     st.dataframe(report['misclassified'],hide_index=True,width="stretch")
     st.caption('Escores não são gravidade, probabilidade calibrada de falha ou estimativa financeira. Falsos negativos omitem candidatos; falsos positivos aumentam o trabalho de revisão.')
