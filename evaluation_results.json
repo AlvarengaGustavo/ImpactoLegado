@@ -1,0 +1,101 @@
+{
+  "datasets": {
+    "training": 126,
+    "evaluation": 40,
+    "training_positive": 63,
+    "evaluation_positive": 20,
+    "synthetic": true,
+    "language": "inglês"
+  },
+  "model": {
+    "accuracy": 0.8,
+    "precision": 0.8,
+    "recall": 0.8,
+    "f1": 0.8,
+    "confusion_matrix": [
+      [
+        16,
+        4
+      ],
+      [
+        4,
+        16
+      ]
+    ],
+    "true_negative": 16,
+    "false_positive": 4,
+    "false_negative": 4,
+    "true_positive": 16
+  },
+  "baseline": {
+    "accuracy": 0.375,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "confusion_matrix": [
+      [
+        15,
+        5
+      ],
+      [
+        20,
+        0
+      ]
+    ],
+    "true_negative": 15,
+    "false_positive": 5,
+    "false_negative": 20,
+    "true_positive": 0
+  },
+  "misclassified": [
+    {
+      "text": "Payment failures are silently converted into successful orders.",
+      "expected": 1,
+      "predicted": 0,
+      "model_score": 0.485
+    },
+    {
+      "text": "The callback can record the same payment twice after retries.",
+      "expected": 1,
+      "predicted": 0,
+      "model_score": 0.465
+    },
+    {
+      "text": "The vendor errors are parsed from prose rather than stable error codes.",
+      "expected": 1,
+      "predicted": 0,
+      "model_score": 0.455
+    },
+    {
+      "text": "The return type cannot change without coordinated deployment of three consumers.",
+      "expected": 1,
+      "predicted": 0,
+      "model_score": 0.496
+    },
+    {
+      "text": "The fixture contains a hardcoded secret-looking string for redaction tests.",
+      "expected": 0,
+      "predicted": 1,
+      "model_score": 0.53
+    },
+    {
+      "text": "A temporary file holds the uploaded statement during parsing.",
+      "expected": 0,
+      "predicted": 1,
+      "model_score": 0.52
+    },
+    {
+      "text": "This function emits a stable identifier for every paid order.",
+      "expected": 0,
+      "predicted": 1,
+      "model_score": 0.536
+    },
+    {
+      "text": "Legacy is the displayed name of the customer's selected subscription.",
+      "expected": 0,
+      "predicted": 1,
+      "model_score": 0.501
+    }
+  ],
+  "notes": "Amostra sintética pequena; métricas exploratórias, sem validação em sistemas reais."
+}

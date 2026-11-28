@@ -1,0 +1,506 @@
+[
+  {
+    "text": "Temporary workaround for a deprecated coupon rule",
+    "label": 1
+  },
+  {
+    "text": "TODO replace duplicated discount calculation across modules",
+    "label": 1
+  },
+  {
+    "text": "FIXME hardcoded fee is incompatible with future plans",
+    "label": 1
+  },
+  {
+    "text": "No tests for the legacy refund edge cases",
+    "label": 1
+  },
+  {
+    "text": "This adapter relies on obsolete schema and needs migration",
+    "label": 1
+  },
+  {
+    "text": "Copy pasted validation must be consolidated later",
+    "label": 1
+  },
+  {
+    "text": "Compatibility hack for the old checkout flow",
+    "label": 1
+  },
+  {
+    "text": "Legacy branch cannot be removed until invoices migrate",
+    "label": 1
+  },
+  {
+    "text": "FIXME remove this hardcoded exception for older customers",
+    "label": 1
+  },
+  {
+    "text": "Technical debt: duplicated invoice rounding logic",
+    "label": 1
+  },
+  {
+    "text": "Workaround for missing contract test in payment gateway",
+    "label": 1
+  },
+  {
+    "text": "TODO migrate away from deprecated database field",
+    "label": 1
+  },
+  {
+    "text": "Unverified behavior inherited from legacy order processor",
+    "label": 1
+  },
+  {
+    "text": "Refactor this tightly coupled billing component",
+    "label": 1
+  },
+  {
+    "text": "Missing tests for rounding and currency conversion",
+    "label": 1
+  },
+  {
+    "text": "Hardcoded business rule awaiting replacement",
+    "label": 1
+  },
+  {
+    "text": "TODO document the implicit inventory assumptions",
+    "label": 1
+  },
+  {
+    "text": "Hotfix duplicated here because the old module is fragile",
+    "label": 1
+  },
+  {
+    "text": "Return a receipt for the customer",
+    "label": 0
+  },
+  {
+    "text": "Amounts are represented in cents to avoid float conversion",
+    "label": 0
+  },
+  {
+    "text": "Discount is applied after computing the subtotal",
+    "label": 0
+  },
+  {
+    "text": "This branch handles customers without a coupon",
+    "label": 0
+  },
+  {
+    "text": "Validate that quantity is a positive integer",
+    "label": 0
+  },
+  {
+    "text": "Invoice date is formatted in local time",
+    "label": 0
+  },
+  {
+    "text": "The function returns the total price",
+    "label": 0
+  },
+  {
+    "text": "Convert the product name to uppercase",
+    "label": 0
+  },
+  {
+    "text": "A receipt includes the subtotal and paid amount",
+    "label": 0
+  },
+  {
+    "text": "We use decimal values for monetary operations",
+    "label": 0
+  },
+  {
+    "text": "Load orders from the local sample directory",
+    "label": 0
+  },
+  {
+    "text": "The test checks a single order without a discount",
+    "label": 0
+  },
+  {
+    "text": "Represent the coupon amount as an integer",
+    "label": 0
+  },
+  {
+    "text": "Skip an empty cart in the report",
+    "label": 0
+  },
+  {
+    "text": "A negative quantity produces a validation error",
+    "label": 0
+  },
+  {
+    "text": "The caller supplies the configured currency",
+    "label": 0
+  },
+  {
+    "text": "The receipt number increments after each payment",
+    "label": 0
+  },
+  {
+    "text": "Group completed sales by the transaction date",
+    "label": 0
+  },
+  {
+    "text": "The duplicated rounding branch diverges whenever a new currency is introduced.",
+    "label": 1
+  },
+  {
+    "text": "This method bypasses validation until the old clients are retired.",
+    "label": 1
+  },
+  {
+    "text": "Every billing change requires patching three copies of this rule.",
+    "label": 1
+  },
+  {
+    "text": "We still parse the retired response format because some terminals cannot upgrade.",
+    "label": 1
+  },
+  {
+    "text": "No regression checks exist for partner-specific refunds.",
+    "label": 1
+  },
+  {
+    "text": "The old gateway silently swallows errors; replace it before onboarding new merchants.",
+    "label": 1
+  },
+  {
+    "text": "Nobody knows why archived customers get a different tax rate.",
+    "label": 1
+  },
+  {
+    "text": "This table stores two conflicting representations pending migration.",
+    "label": 1
+  },
+  {
+    "text": "A circular import forces startup code to load in a particular order.",
+    "label": 1
+  },
+  {
+    "text": "The migration left a second implementation of the invoice total.",
+    "label": 1
+  },
+  {
+    "text": "Our runbook describes fields that the new schema no longer contains.",
+    "label": 1
+  },
+  {
+    "text": "Changing this discount requires editing unrelated payment code.",
+    "label": 1
+  },
+  {
+    "text": "We kept the prototype adapter after the external API changed.",
+    "label": 1
+  },
+  {
+    "text": "The reconciliation logic depends on undocumented bank behavior.",
+    "label": 1
+  },
+  {
+    "text": "This branch exists solely to accommodate an obsolete device protocol.",
+    "label": 1
+  },
+  {
+    "text": "These assertions skip the only failure mode observed in production.",
+    "label": 1
+  },
+  {
+    "text": "The refund calculation was copied before the shared library existed.",
+    "label": 1
+  },
+  {
+    "text": "A single developer holds the mapping for legacy settlement codes.",
+    "label": 1
+  },
+  {
+    "text": "A manual database repair is required whenever this job retries.",
+    "label": 1
+  },
+  {
+    "text": "The service cannot be upgraded while callers depend on its private types.",
+    "label": 1
+  },
+  {
+    "text": "The old tax calculation has no test for cross-border orders.",
+    "label": 1
+  },
+  {
+    "text": "The compatibility layer has grown into a permanent business rule.",
+    "label": 1
+  },
+  {
+    "text": "Documentation refers to a removed endpoint, making incident response slower.",
+    "label": 1
+  },
+  {
+    "text": "Repeated exception handlers disagree on which errors can be retried.",
+    "label": 1
+  },
+  {
+    "text": "The storage format locks reporting to the retired version of the exporter.",
+    "label": 1
+  },
+  {
+    "text": "An untracked batch job still writes to the table during migrations.",
+    "label": 1
+  },
+  {
+    "text": "The retry loop lacks a limit and hides failed invoices.",
+    "label": 1
+  },
+  {
+    "text": "Our integration tests never exercise a real declined card response.",
+    "label": 1
+  },
+  {
+    "text": "This function combines formatting and persistence because of an early shortcut.",
+    "label": 1
+  },
+  {
+    "text": "The customer tier mapping is stored only in an engineer's spreadsheet.",
+    "label": 1
+  },
+  {
+    "text": "The query depends on column order instead of named fields.",
+    "label": 1
+  },
+  {
+    "text": "Invoice generation and refunds both maintain separate customer eligibility rules.",
+    "label": 1
+  },
+  {
+    "text": "A missing migration prevents removal of the old authentication bridge.",
+    "label": 1
+  },
+  {
+    "text": "The package requires an unsupported version of the payment driver.",
+    "label": 1
+  },
+  {
+    "text": "A production-only flag selects the obsolete settlement workflow.",
+    "label": 1
+  },
+  {
+    "text": "The inventory reservation is not rolled back when payment fails.",
+    "label": 1
+  },
+  {
+    "text": "Reports rely on a brittle text match against vendor error messages.",
+    "label": 1
+  },
+  {
+    "text": "The upgrade path is blocked by a hardcoded file system location.",
+    "label": 1
+  },
+  {
+    "text": "We need characterization tests before splitting this legacy calculation.",
+    "label": 1
+  },
+  {
+    "text": "A timestamp conversion is repeated in four services with different offsets.",
+    "label": 1
+  },
+  {
+    "text": "Nobody documented the exception for suspended wholesale accounts.",
+    "label": 1
+  },
+  {
+    "text": "The old callback assumes a single delivery even though retries happen.",
+    "label": 1
+  },
+  {
+    "text": "Updating this schema breaks a second consumer that has no contract test.",
+    "label": 1
+  },
+  {
+    "text": "A temporary export file has become the source of truth for billing.",
+    "label": 1
+  },
+  {
+    "text": "We cannot remove the fallback until historical data is migrated.",
+    "label": 1
+  },
+  {
+    "text": "The receipt includes an optional reference number supplied by the cashier.",
+    "label": 0
+  },
+  {
+    "text": "Use the previous calendar month when filtering completed orders.",
+    "label": 0
+  },
+  {
+    "text": "TODO add a download button to the dashboard next semester.",
+    "label": 0
+  },
+  {
+    "text": "Temporary preview files are deleted after a successful import.",
+    "label": 0
+  },
+  {
+    "text": "Legacy account IDs remain valid inputs according to the published contract.",
+    "label": 0
+  },
+  {
+    "text": "FIXME in the sample text is used to verify the syntax highlighter.",
+    "label": 0
+  },
+  {
+    "text": "A hardcoded test fixture makes this unit test deterministic.",
+    "label": 0
+  },
+  {
+    "text": "The adapter converts a documented vendor format to our domain type.",
+    "label": 0
+  },
+  {
+    "text": "This branch returns zero for an empty basket by design.",
+    "label": 0
+  },
+  {
+    "text": "The tax amount is rounded according to the approved accounting specification.",
+    "label": 0
+  },
+  {
+    "text": "The migration script records its version in a metadata table.",
+    "label": 0
+  },
+  {
+    "text": "A TODO for the planned search screen does not change existing behavior.",
+    "label": 0
+  },
+  {
+    "text": "A compatibility test verifies that version one clients still work.",
+    "label": 0
+  },
+  {
+    "text": "The archived flag is retained for audit reporting under the contract.",
+    "label": 0
+  },
+  {
+    "text": "The refund must reference the original transaction identifier.",
+    "label": 0
+  },
+  {
+    "text": "Cache entries expire after the configured time to live.",
+    "label": 0
+  },
+  {
+    "text": "The schema was reviewed with the external vendor before implementation.",
+    "label": 0
+  },
+  {
+    "text": "A mock gateway responds with the configured fixture status.",
+    "label": 0
+  },
+  {
+    "text": "Temporary tokens expire after ten minutes as required by the protocol.",
+    "label": 0
+  },
+  {
+    "text": "This helper returns the local date in ISO format.",
+    "label": 0
+  },
+  {
+    "text": "The old records are immutable for legal retention purposes.",
+    "label": 0
+  },
+  {
+    "text": "A workaround example appears in user-facing documentation only.",
+    "label": 0
+  },
+  {
+    "text": "The invoice is rejected when the currency code is missing.",
+    "label": 0
+  },
+  {
+    "text": "The public interface accepts a list of invoice line items.",
+    "label": 0
+  },
+  {
+    "text": "TODO add localization for the new settings page in the next release.",
+    "label": 0
+  },
+  {
+    "text": "Rows are sorted by creation time before pagination.",
+    "label": 0
+  },
+  {
+    "text": "The integration contract pins the supported API version.",
+    "label": 0
+  },
+  {
+    "text": "The checksum detects damaged imports before they are persisted.",
+    "label": 0
+  },
+  {
+    "text": "Customer names are normalized only for search indexing.",
+    "label": 0
+  },
+  {
+    "text": "The report excludes cancelled transactions by product requirement.",
+    "label": 0
+  },
+  {
+    "text": "The previous value is preserved in a historical audit field.",
+    "label": 0
+  },
+  {
+    "text": "The legacy label is shown to users for backward-compatible terminology.",
+    "label": 0
+  },
+  {
+    "text": "The test intentionally covers the malformed payload branch.",
+    "label": 0
+  },
+  {
+    "text": "A hardcoded value in this example illustrates the configuration file format.",
+    "label": 0
+  },
+  {
+    "text": "The payment provider may return a pending state until settlement.",
+    "label": 0
+  },
+  {
+    "text": "A FIXME marker is literally included in the parser test input.",
+    "label": 0
+  },
+  {
+    "text": "The mapping is generated from a documented and reviewed enum.",
+    "label": 0
+  },
+  {
+    "text": "Old invoice numbers remain searchable after the upgrade.",
+    "label": 0
+  },
+  {
+    "text": "This note explains why decimal arithmetic is required for money.",
+    "label": 0
+  },
+  {
+    "text": "The data loader avoids duplicate transactions using their event IDs.",
+    "label": 0
+  },
+  {
+    "text": "The request is validated before we call the vendor endpoint.",
+    "label": 0
+  },
+  {
+    "text": "The UI disables the submit button while a payment is pending.",
+    "label": 0
+  },
+  {
+    "text": "A draft report is saved only after the user confirms.",
+    "label": 0
+  },
+  {
+    "text": "The retry count is configurable and documented in the runbook.",
+    "label": 0
+  },
+  {
+    "text": "The process closes the input stream after parsing.",
+    "label": 0
+  }
+]

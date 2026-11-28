@@ -1,0 +1,162 @@
+[
+  {
+    "text": "No one can explain the special settlement path for merged accounts.",
+    "label": 1
+  },
+  {
+    "text": "The current migration leaves refunds writing the deprecated column.",
+    "label": 1
+  },
+  {
+    "text": "Payment failures are silently converted into successful orders.",
+    "label": 1
+  },
+  {
+    "text": "A second copy of the tax rule was added for mobile orders.",
+    "label": 1
+  },
+  {
+    "text": "The gateway adapter accepts an obsolete signature that the vendor removed.",
+    "label": 1
+  },
+  {
+    "text": "Our checks do not cover orders with two simultaneous discounts.",
+    "label": 1
+  },
+  {
+    "text": "There is no documented owner for the batch reconciliation procedure.",
+    "label": 1
+  },
+  {
+    "text": "The receipt flow depends on a shared mutable state from checkout.",
+    "label": 1
+  },
+  {
+    "text": "Changing delivery fees requires rebuilding the invoice parser.",
+    "label": 1
+  },
+  {
+    "text": "An unsupported client library pins the service to an old runtime.",
+    "label": 1
+  },
+  {
+    "text": "Some merchants need a manual SQL fix after interrupted imports.",
+    "label": 1
+  },
+  {
+    "text": "The callback can record the same payment twice after retries.",
+    "label": 1
+  },
+  {
+    "text": "A hidden dependency on server timezone changes invoice totals.",
+    "label": 1
+  },
+  {
+    "text": "We cannot replace this module until undocumented customer exceptions are collected.",
+    "label": 1
+  },
+  {
+    "text": "The payout mapping is duplicated between settlement and reporting.",
+    "label": 1
+  },
+  {
+    "text": "No test asserts the behaviour of expired vouchers.",
+    "label": 1
+  },
+  {
+    "text": "The vendor errors are parsed from prose rather than stable error codes.",
+    "label": 1
+  },
+  {
+    "text": "This shortcut assumes a single tenant and complicates onboarding.",
+    "label": 1
+  },
+  {
+    "text": "The old report job bypasses the current authorization policy.",
+    "label": 1
+  },
+  {
+    "text": "The return type cannot change without coordinated deployment of three consumers.",
+    "label": 1
+  },
+  {
+    "text": "TODO add a chart for weekly orders after the current milestone.",
+    "label": 0
+  },
+  {
+    "text": "The old account number is accepted under the published migration contract.",
+    "label": 0
+  },
+  {
+    "text": "The fixture contains a hardcoded secret-looking string for redaction tests.",
+    "label": 0
+  },
+  {
+    "text": "A temporary file holds the uploaded statement during parsing.",
+    "label": 0
+  },
+  {
+    "text": "This function emits a stable identifier for every paid order.",
+    "label": 0
+  },
+  {
+    "text": "FIXME is a literal word in the sample comment used by the editor test.",
+    "label": 0
+  },
+  {
+    "text": "The adapter uses version two of the vendor's supported interface.",
+    "label": 0
+  },
+  {
+    "text": "Invoice totals are recomputed after an item is removed.",
+    "label": 0
+  },
+  {
+    "text": "The fallback translation is specified for customers without a preferred language.",
+    "label": 0
+  },
+  {
+    "text": "A workaround is described here as an example in the training guide.",
+    "label": 0
+  },
+  {
+    "text": "An archived sale is available in read-only audit history.",
+    "label": 0
+  },
+  {
+    "text": "TODO add keyboard shortcuts to the planned analytics page.",
+    "label": 0
+  },
+  {
+    "text": "The test exercises the error response for expired credentials.",
+    "label": 0
+  },
+  {
+    "text": "This branch handles a zero quantity according to the sales policy.",
+    "label": 0
+  },
+  {
+    "text": "The schema is validated against the agreed event contract.",
+    "label": 0
+  },
+  {
+    "text": "Legacy is the displayed name of the customer's selected subscription.",
+    "label": 0
+  },
+  {
+    "text": "The configurable retry interval prevents excessive vendor requests.",
+    "label": 0
+  },
+  {
+    "text": "The subtotal is stored as cents to preserve exact monetary calculations.",
+    "label": 0
+  },
+  {
+    "text": "The import skips records already found by their unique transaction key.",
+    "label": 0
+  },
+  {
+    "text": "A new feature flag enables the upcoming customer notes screen.",
+    "label": 0
+  }
+]
